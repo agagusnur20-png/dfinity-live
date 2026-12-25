@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: dfinity-live
+    runtime: docker
+    plan: free
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DISABLE_AUTO_TUNNEL
+        value: "1"
+    healthCheckPath: /api/health
